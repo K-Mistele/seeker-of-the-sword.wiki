@@ -1,4 +1,4 @@
-# Control Scheme 
+
 ## Movement, Basic Controls 
 * `w` - move up
 * `s` - move down
