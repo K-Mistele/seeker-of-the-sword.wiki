@@ -7,6 +7,7 @@
 * `&` - Cyclopes: a lumbering brute that dwells exclusively in mountains and forests, but dishes out moderate damage
 * `?` - Wraith: a creeping nightmare that relentlessly pursues you; your only escape is running water
 
-## Dungeon Mobs: coming soon!
-* `!` - Wizard: a weak but dangerous foe that deals ranged damage and spawns imps to protect it
-* `i` - Imp: a weak enemy spawned by wizards, can traverse Lava
+## Dungeon Mobs
+* `!` - Wizard: a weak but dangerous foe that deals ranged damage
+* `*` - Necromancer: an insubstantial enemy incapable of dealing melee damage, spawns cursed shadows to assault the player
+* `[backtick]` - Cursed Shadow: an enemy drawn from the void by Necromancers to attack the player
